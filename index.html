@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variable Case Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Variable Case Converter</h1>
+        <p>Type your text below and click Convert.</p>
+
+        <label for="inputText">Enter text:</label>
+        <input type="text" id="inputText" placeholder="e.g., total invoice amount">
+
+        <button onclick="convert()">Convert</button>
+        <button onclick="clearAll()">Clear</button>
+
+        <p id="message"></p>
+
+        <hr>
+
+        <h3>Results:</h3>
+        <p><strong>camelCase:</strong> <span id="camelCase"></span></p>
+        <p><strong>PascalCase:</strong> <span id="pascalCase"></span></p>
+        <p><strong>snake_case:</strong> <span id="snakeCase"></span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
